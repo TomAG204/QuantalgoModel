@@ -1,0 +1,2 @@
+# QuantalgoModel
+A Trading Model
